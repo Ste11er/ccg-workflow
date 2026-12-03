@@ -1,0 +1,9 @@
+{
+  "name": "antigravity-ccg",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "bin": { "ccg-codex": "./bin/ccg-codex.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
